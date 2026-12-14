@@ -1,0 +1,102 @@
+<!doctype html>
+<title>Alex Rivera — Product Designer</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--bg:#fafaf8;--card:#fff;--line:#e4e5e1;--ink:#15171c;--soft:#4c5260;--dim:#8a8f99;--accent:#2563eb;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+html{background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body{margin:0;background:radial-gradient(900px 480px at 50% -120px,#dfe9ff 0,transparent 70%) no-repeat}
+main{font-size:16px;max-width:680px;margin:0 auto;padding:72px 24px 96px}
+main>*{animation:up .6s both}
+main>:nth-child(2){animation-delay:.06s}main>:nth-child(3){animation-delay:.12s}main>:nth-child(n+4){animation-delay:.18s}
+@keyframes up{from{opacity:0;transform:translateY(10px)}}
+@media(prefers-reduced-motion:reduce){main>*{animation:none}}
+a{color:inherit}
+.hero{display:flex;gap:24px;align-items:center}
+.hero img{width:104px;height:104px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 1px var(--line),0 0 0 5px var(--bg),0 0 0 6px #cdd5e3}
+h1{font-size:38px;line-height:1.1;letter-spacing:-.02em;margin:0 0 6px;font-weight:650}
+.tag{font:13px var(--mono);color:var(--accent);letter-spacing:.04em}
+.lead{font-size:19px;line-height:1.55;color:var(--soft);margin:32px 0 20px;text-wrap:pretty}
+.lead b{color:var(--ink);font-weight:500}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a,.faces a{font:13px var(--mono);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 14px;color:var(--soft);transition:.15s}
+.links a:hover,.faces a:hover{color:var(--ink);border-color:#b9c1cf;background:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin:40px 0 0;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.stats div{padding:18px 20px}.stats div+div{border-left:1px solid var(--line)}
+.stats b{display:block;font-size:26px;font-weight:650;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stats span,h2{font:11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+h2{margin:56px 0 16px;font-weight:400}
+.file{margin-top:40px;border:1px solid #cddcf7;border-radius:14px;padding:22px;background:linear-gradient(180deg,#f1f6ff,#fff)}
+.file h3{margin:0 0 6px;font-size:17px;font-weight:600}
+.file p{margin:0 0 16px;color:var(--soft);font-size:15px}
+.faces{display:flex;flex-wrap:wrap;gap:8px}
+.faces a{color:var(--accent);border-color:#cddcf7;background:#fff}
+pre{font:13px var(--mono);color:var(--soft);background:#f4f5f7;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:16px 0 0;overflow-x:auto}
+pre i{color:var(--dim);font-style:normal}
+.apps{display:grid;gap:10px}
+.app{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:var(--card)}
+.app b{font-weight:600}.app em{font:11px var(--mono);font-style:normal;color:var(--accent);letter-spacing:.06em;margin-left:8px;white-space:nowrap}
+.app p{margin:4px 0 0;color:var(--soft);font-size:15px}
+.xp{list-style:none;margin:0;padding:0}
+.xp li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+.xp time{font:12px/2 var(--mono);color:var(--dim)}
+.xp b{display:block;font-weight:600}.xp span{color:var(--soft);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:14px;color:var(--soft);border:1px solid var(--line);border-radius:8px;padding:5px 11px;background:var(--card)}
+.end{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);font:13px var(--mono);color:var(--dim);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:520px){main{padding-top:48px}h1{font-size:30px}.hero{gap:16px}.hero img{width:80px;height:80px}.lead{font-size:17px}.stats b{font-size:21px}.stats div{padding:14px}.xp li{grid-template-columns:1fr;gap:0}}
+</style>
+<main>
+<header class="hero">
+<img id="me" alt="Alex Rivera" width="104" height="104">
+<div><h1>Alex Rivera</h1><div class="tag">PRODUCT DESIGNER</div></div>
+</header>
+<p class="lead">I'm a product designer. I work from <b>early research</b> through to <b>production front-end code</b>. Replace this page with your own.</p>
+<nav class="links">
+<a href="https://github.com/example">github ↗</a><a href="https://linkedin.com/in/example">linkedin ↗</a><a href="https://example.com">example.com ↗</a><a href="mailto:alex@example.com">email</a>
+</nav>
+<section class="stats">
+<div><b>8 yrs</b><span>Experience</span></div>
+<div><b>12</b><span>Products shipped</span></div>
+<div><b>5</b><span>Teams supported</span></div>
+</section>
+<section class="file">
+<h3>This file can take on many forms.</h3>
+<p>You are looking at a single <span id="kb"></span> file. The same bytes are my photo, my resume as a PDF and a Word document, a ZIP of the code that built it, and a program that can rebuild itself. Save it under another name:</p>
+<div class="faces">
+<a data-ext="jpg">photo .jpg</a><a data-ext="pdf">resume .pdf</a><a data-ext="docx">resume .docx</a><a data-ext="zip">source .zip</a>
+</div>
+<pre>python3 <span class="fn"></span>.jpg          <i># prints my resume</i>
+python3 <span class="fn"></span>.jpg rebuild  <i># rebuilds this file, byte for byte</i></pre>
+</section>
+<h2>Projects</h2>
+<div class="apps">
+<div class="app"><b>Field Notes</b><em>APP</em><p>An offline-first note-taking app for researchers.</p></div>
+<div class="app"><b>Palette</b><em>OPEN SOURCE</em><p>A colour contrast checker for designers and developers.</p></div>
+</div>
+<h2>Experience</h2>
+<ul class="xp">
+<li><time>2023 — now</time><div><b>Senior Product Designer</b><span>Example Co</span></div></li>
+<li><time>2019 — 2022</time><div><b>Product Designer</b><span>Sample Studio</span></div></li>
+<li><time>2017 — 2019</time><div><b>Junior Designer</b><span>Placeholder Labs</span></div></li>
+</ul>
+<h2>Skills</h2>
+<div class="chips"><span>Figma</span><span>Prototyping</span><span>User research</span><span>Design systems</span><span>HTML & CSS</span></div>
+<footer class="end"><span>One file. No dependencies.</span><a href="mailto:alex@example.com">alex@example.com</a></footer>
+</main>
+<script>
+// This file is itself a JPEG, so the photo costs zero extra bytes,
+// and every "download" below is this same file under another name.
+var self = location.href.split("#")[0].split("?")[0];
+var base = decodeURIComponent(self.split("/").pop()).replace(/\.[^.]*$/, "") || "me";
+document.getElementById("me").src = self;
+document.querySelectorAll(".fn").forEach(function (el) { el.textContent = base; });
+document.querySelectorAll("[data-ext]").forEach(function (a) {
+  a.href = self;
+  a.download = base + "." + a.dataset.ext;
+});
+fetch(self).then(function (r) { return r.blob(); }).then(function (b) {
+  document.getElementById("kb").textContent = Math.round(b.size / 1024) + " KB";
+}).catch(function () {});
+</script>
